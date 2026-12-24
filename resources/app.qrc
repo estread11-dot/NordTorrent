@@ -1,0 +1,7 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="help.md">../docs/help.md</file>
+    <file alias="faq.md">../docs/faq.md</file>
+    <file alias="licenses.md">../docs/licenses.md</file>
+  </qresource>
+</RCC>

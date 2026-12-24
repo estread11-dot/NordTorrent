@@ -1,0 +1,5 @@
+#pragma once
+#define NORD_VERSION "1.1.0"
+#define NORD_VERSION_MAJOR 1
+#define NORD_VERSION_MINOR 1
+#define NORD_VERSION_PATCH 0

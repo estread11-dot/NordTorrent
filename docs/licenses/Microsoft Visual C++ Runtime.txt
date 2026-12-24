@@ -1,0 +1,8 @@
+Microsoft Visual C++ Runtime (msvcp140*.dll, vcruntime140*.dll)
+
+Файлы созданы корпорацией Microsoft и входят в состав Visual Studio 2022.
+Они распространяются вместе с программой на условиях лицензии Visual Studio:
+перечень разрешённых к распространению файлов (Distributable Code) —
+https://learn.microsoft.com/visualstudio/releases/2022/redistribution
+
+Copyright (c) Microsoft Corporation. All rights reserved.

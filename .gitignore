@@ -1,0 +1,10 @@
+/.deps/
+/build/
+/dist/
+/dist-test/
+/tests/work*/
+/tests/media/
+/tests/logs/
+/tests/sandbox-results/
+/NordTorrent_Prompt_RU.txt
+__pycache__/

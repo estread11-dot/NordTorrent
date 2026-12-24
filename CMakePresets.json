@@ -1,0 +1,28 @@
+{
+  "version": 6,
+  "configurePresets": [
+    {
+      "name": "release",
+      "displayName": "Windows x64, Release",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/.deps/vcpkg/scripts/buildsystems/vcpkg.cmake",
+        "VCPKG_INSTALLED_DIR": "${sourceDir}/.deps/installed",
+        "VCPKG_TARGET_TRIPLET": "x64-windows-nord",
+        "VCPKG_HOST_TRIPLET": "x64-windows-nord",
+        "VCPKG_MANIFEST_INSTALL": "OFF"
+      },
+      "environment": {
+        "VSLANG": "1033"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "release",
+      "configurePreset": "release"
+    }
+  ]
+}
